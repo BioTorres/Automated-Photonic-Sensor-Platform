@@ -3,7 +3,7 @@
 ## Requirements
 
 - Compatible Ocean Optics spectrometer.
-- Ocean Optics Ocean Direct SDK (must be installed and have a valid license, as it is a paid product).
+- Ocean Optics Ocean Direct SDK (must be installed and have a valid license, as it is a paid product): https://www.oceanoptics.com/software/
 - MATLAB (recommended version: R2021a or newer).
 - Windows operating system.
 
